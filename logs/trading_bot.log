@@ -1,0 +1,4 @@
+2026-03-15 13:20:30,612 | INFO | Order Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-03-15 13:20:30,613 | INFO | Order Response: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'orderId': 3234881, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 62679.21, 'timestamp': 1773561030613}
+2026-03-15 13:20:58,542 | INFO | Order Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-03-15 13:20:58,543 | INFO | Order Response: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'orderId': 4049223, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 64128.33, 'timestamp': 1773561058543}

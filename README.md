@@ -1,0 +1,1 @@
+This implementation includes a mock Binance client that simulates Futures order placement. It allows testing of the trading bot logic,CLI interface, validation, and logging without requiring a live Binance Testnet account.
